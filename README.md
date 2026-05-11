@@ -1,10 +1,23 @@
-# MF: Sidebar Lateral Izquierdo (Left Sidebar Component)
+# Admin Dashboard Panel
 
-## Descripción del Proyecto
+Modern and responsive admin dashboard interface focused on analytics, navigation, and management workflows.
 
-Este proyecto, denominado "MF: Sidebar Lateral Izquierdo", es un componente de interfaz de usuario diseñado para crear una barra lateral izquierda interactiva y responsiva. Su objetivo es proporcionar una navegación clara y accesible dentro de una aplicación web o de escritorio, mejorando la experiencia del usuario al organizar el contenido y las funcionalidades principales.
+This project was created to demonstrate the process of transforming a Figma design into a functional and scalable frontend implementation while maintaining responsiveness and clean component architecture.
 
-El diseño original de este componente está disponible en Figma, lo que asegura una implementación fiel a la visión de diseño.
+---
+
+## Project Overview
+
+The dashboard includes a collapsible sidebar navigation system designed to improve usability and organization inside administrative platforms or internal tools.
+
+The implementation focuses on:
+- Responsive layouts
+- Reusable UI components
+- Clean frontend structure
+- User experience consistency
+- Figma-to-code accuracy
+
+---
 
 ## Screenshots
 
@@ -12,48 +25,90 @@ El diseño original de este componente está disponible en Figma, lo que asegura
 
 <img src="./screenshots/figma.png" />
 
-### Resultado
+### Final Result
 
 <img src="./screenshots/resultado.png" />
 
-## Características (Potenciales)
+---
 
-*   **Diseño Responsivo**: Adaptable a diferentes tamaños de pantalla y dispositivos.
-*   **Navegación Intuitiva**: Facilita el acceso a las diferentes secciones de la aplicación.
-*   **Personalizable**: Fácilmente adaptable en cuanto a estilos y contenido para ajustarse a la identidad de marca del proyecto.
-*   **Estado Expandido/Colapsado**: Permite al usuario alternar entre una vista completa y una vista minimizada de la barra lateral.
-*   **Integración Sencilla**: Diseñado para ser fácilmente integrado en proyectos existentes.
+## Features
 
-## Tecnologías Utilizadas (Asumidas)
+- Responsive dashboard layout
+- Collapsible sidebar navigation
+- Modern admin panel interface
+- Reusable component structure
+- Mobile-friendly design
+- Organized navigation experience
+- Clean and scalable frontend architecture
 
-*   HTML5
-*   CSS3 (o preprocesadores como SASS/LESS)
-*   JavaScript (Vanilla JS o un framework/librería como React, Vue, Angular)
-*   npm (para gestión de paquetes)
+---
 
-## Cómo Ejecutar el Código
+## Tech Stack
 
-Sigue estos pasos para poner en marcha el proyecto en tu entorno local:
+- React
+- TypeScript
+- Tailwind CSS
+- Vite
+- npm
 
-1.  **Instalar Dependencias**:
-    Abre tu terminal en la raíz del proyecto y ejecuta el siguiente comando para instalar todas las dependencias necesarias:
-    ```bash
-    npm i
-    ```
+---
 
-2.  **Iniciar el Servidor de Desarrollo**:
-    Una vez instaladas las dependencias, puedes iniciar el servidor de desarrollo con:
-    ```bash
-    npm run dev
-    ```
-    Esto usualmente abrirá el proyecto en tu navegador web predeterminado en una dirección como `http://localhost:3000` (la dirección exacta puede variar).
+## Technical Decisions
 
-## Contribuciones
+### Responsive Design
+The layout was implemented with responsiveness in mind to ensure usability across desktop and mobile devices.
 
-Las contribuciones son bienvenidas. Si deseas mejorar este componente, por favor, sigue estos pasos:
+### Component Architecture
+The interface was divided into reusable components to simplify maintenance and future scalability.
 
-1.  Haz un "fork" del repositorio.
-2.  Crea una nueva rama (`git checkout -b feature/nueva-caracteristica`).
-3.  Realiza tus cambios y haz "commit" (`git commit -am 'Agrega nueva característica'`).
-4.  Sube tus cambios a tu "fork" (`git push origin feature/nueva-caracteristica`).
-5.  Abre un "Pull Request".
+### Figma-to-Code Workflow
+Special attention was given to spacing, alignment, typography, and layout consistency to accurately reproduce the original design.
+
+---
+
+## Local Development
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
+
+```bash
+npm run dev
+```
+
+The application will usually be available at:
+
+```txt
+http://localhost:3000
+```
+
+---
+
+## Project Structure
+
+```txt
+src/
+ ├── components/
+ ├── layouts/
+ ├── hooks/
+ ├── styles/
+ └── utils/
+```
+
+---
+
+## Challenges
+
+One of the main challenges during development was maintaining visual consistency with the original Figma design while keeping the sidebar flexible and fully responsive.
+
+Another important aspect was organizing the layout into reusable sections to improve scalability and readability.
+
+---
+
+## Notes
+
+This project was created for educational and portfolio purposes based on a public Figma design.
