@@ -6,6 +6,16 @@ Este proyecto, denominado "MF: Sidebar Lateral Izquierdo", es un componente de i
 
 El diseño original de este componente está disponible en Figma, lo que asegura una implementación fiel a la visión de diseño.
 
+## Screenshots
+
+### Figma
+
+<img src="./screenshots/figma.png" />
+
+### Resultado
+
+<img src="./screenshots/resultado.png" />
+
 ## Características (Potenciales)
 
 *   **Diseño Responsivo**: Adaptable a diferentes tamaños de pantalla y dispositivos.
